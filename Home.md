@@ -140,5 +140,10 @@ await cg.create_coop_game()
 await cg.start_matchmaking()
 ```
 
+## Random stuff
+
+* You should activate camera lock once in COOP games.
+* For other modes, it needs to be activated every game. Check line 150 of bot.py.
+
 Feel free to open an issue for bugs / requests.
 Feel free to contribute through here or send me an email.
