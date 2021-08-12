@@ -31,6 +31,11 @@ pip install -r requirements.txt
 python main.py
 ```
  
+### Stop script
+* Use END key of your keyboard
+* or check controller/devices/listener.py and change the key in on_press
+ 
+
 ## Log everything that appears in the console to files (logger/logger.py)
 ```python
 def get_logger(name="LPBv2", log_to_file=True):
