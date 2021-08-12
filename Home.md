@@ -5,7 +5,7 @@ This documentation is for v2 only.
 
 ## Disclaimer
 
-- This is a fun project for me, I don't care and do not support you if you just want to bot for accounts (also there are more efficient alternatives for this).
+- This is a fun project for me, I do not care and do not support you if you just want to bot for accounts (also there are more efficient alternatives for this).
 - This is a beta. Use at your own risk.
 - This script will patch your client and in-game settings (hotkeys, interface): so **backup your settings**.
 
