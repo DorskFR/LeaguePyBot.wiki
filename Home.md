@@ -16,6 +16,7 @@ git clone https://github.com/DorskFR/LeaguePyBot.git
 ```
 
 ### Set Python PATH ([How to set Python PATH](https://duckduckgo.com/?q=how+to+set+python+path))
+* Might not even be necessary
 ```
 export PYTHONPATH="$PWD:$PYTHONPATH"
 cd LPBv2/
